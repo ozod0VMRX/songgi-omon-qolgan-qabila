@@ -1,0 +1,9 @@
+# Godot 4 avtomatik yaratadigan papka (har kompyuterda qayta yaratiladi)
+.godot/
+# Eksport qilingan tayyor o'yin fayllari (ular Release bo'limida)
+build/
+*.x86_64
+*.exe
+*.pck
+*.tar.gz
+*.zip
